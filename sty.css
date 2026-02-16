@@ -419,7 +419,7 @@ footer {
 .login-btn:active {
     Transform: translateY(0); /* Press down effect */
 }
-
+ 
 
 /* --- CHECKOUT MODAL STYLES --- */
 .modal {
